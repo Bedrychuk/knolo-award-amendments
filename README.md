@@ -4,6 +4,12 @@ An agent is about to recommend a competition. A fictional organiser has replaced
 
 **Hold the recommendation.** An earlier observation of revision 2 is enough to pause a fresh but older revision 1. When the organiser really does reinstate cash in revision 3, the same reader can accept it for review.
 
+## Try the two histories
+
+Download [AwardReplay.html](AwardReplay.html) with GitHub’s **Download raw file** button and open it locally. It works offline in English and Ukrainian. Start at **Restore** and switch from **Saw revision 2** to **Missed revision 2**. The image root stays fixed while the decision changes from HOLD to REVIEW. Select **Reinstate** to see both readers accept a genuinely new revision for review.
+
+The viewer uses recorded inputs. The check below rebuilds them through Knolo and compares the page’s decision code with the Python reader.
+
 ## Reproduce locally
 
 On Linux, use Node.js 24 with npm and Python 3.11 or later. No key, model or account is required.
@@ -14,6 +20,14 @@ npm test
 ```
 
 The install downloads public packages from a lockfile. The tests then run offline. To run the consumer tests alone, use `python3 -m unittest -v test_policy`.
+
+After installation, run the [viewer check](check_replay.py) separately with
+
+```sh
+python3 check_replay.py
+```
+
+It runs the live MCP replay, compares the recorded inputs with the fresh results and checks every step of both tours. It also compares the decisions and checkpoints on all 1,364 nonempty sequences of up to five reads over four distinct inputs (original, pending rebuild, credits and reinstatement). Repeated inputs are allowed. This measures agreement on these fixtures only. The restored image provides the same reader input as the original. The [GitHub workflow](.github/workflows/verify.yml) runs the consumer tests, archived receipt checks and viewer check on pushes to main.
 
 ## What the replay demonstrates
 

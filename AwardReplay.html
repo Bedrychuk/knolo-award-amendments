@@ -1,0 +1,370 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Is the cash back? · Award Amendments</title>
+<style>
+:root{--page:#f4f3ed;--ink:#162e2a;--sub:#4e635e;--green:#006451;--lime:#c6f199;--light:#e6f2e7;--line:#d7dfd7;--white:#fffefa;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);font:16px/1.46 system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0}
+button,summary{touch-action:manipulation}
+button:disabled{cursor:default;opacity:.42}
+button:focus-visible,summary:focus-visible{outline:3px solid #1694df;outline-offset:3px}
+button:not(:disabled):hover{box-shadow:inset 0 0 0 2px #539d83}
+button,article,figure,h1,h2,p,dl,dd{margin:0}
+.wrap{max-width:1060px;margin:auto;width:calc(100% - 72px)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.kicker,.mono,.badge,code{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.kicker{font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase}
+header{background:#103c35;color:#fcf9ef}
+.top{height:62px;border-bottom:1px solid #386057}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:15px;letter-spacing:-.025em}
+.brand svg{color:var(--lime)}
+.lang{border:1px solid #729288;border-radius:100px;font:600 12px var(--mono);min-width:76px;padding:8px 12px}
+.hero{min-height:174px;position:relative;padding:24px 0 30px}
+.hero .kicker{color:var(--lime)}
+h1{font:normal clamp(40px,5.5vw,65px)/1.13 Georgia,'Times New Roman',serif;letter-spacing:-.045em;margin:6px 0 9px}
+.hero p{color:#daebe2;font-size:16px;max-width:650px;line-height:1.45}
+.art{width:250px;flex:0 0 25%;height:150px}
+.tour{background:var(--white);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.step{border-bottom:4px solid transparent;display:flex;gap:10px;align-items:center;justify-content:center;padding:18px 4px 15px;font-size:14px;font-weight:600;color:var(--sub)}
+.step b{width:28px;height:28px;display:grid;place-items:center;font:600 13px var(--mono);border:1px solid #c9d6cb;border-radius:50%;flex-shrink:0}
+.step[aria-current=step]{color:var(--green);border-color:var(--green);background:#eff5ec}
+.step[aria-current=step] b{color:white;background:var(--green);border-color:var(--green)}
+.controls{margin:23px 0 16px}
+h2{font-size:22px;line-height:1.3;letter-spacing:-.035em}
+.controls p,.foot{font-size:14px;color:var(--sub);margin-top:4px}
+.arrows{display:flex;gap:7px}
+.arrows button{width:43px;height:41px;display:grid;place-items:center;border-radius:11px;background:var(--white);border:1px solid #b7c9bd}
+.arrows svg{width:18px;height:18px}
+.arrows #next{background:var(--ink);color:white;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns: .94fr 1.15fr;gap:18px;align-items:stretch}
+.card{border-radius:18px;background:var(--white);border:1px solid var(--line);padding:22px 24px;min-width:0;box-shadow:0 2px 3px #18372805}
+.paper{background:#fbfaf3;display:flex;flex-direction:column}
+.hdr{margin-bottom:9px}
+.tag{color:var(--green);background:var(--light);border-radius:6px;font:600 12px var(--mono);padding:5px 8px}
+.papertitle{font:normal 27px/1.22 Georgia,serif;letter-spacing:-.025em;margin:3px 0 14px}
+.slots{border-top:1px dashed #b4c5b9;border-bottom:1px dashed #b4c5b9;padding:10px 0 13px;margin-bottom:12px}
+.slot{display:flex;gap:10px;align-items:center;padding:4px 0;font-size:15px}
+.slot b{font:600 16px var(--mono);margin-left:auto}
+.slot .token{display:grid;place-items:center;width:26px;height:26px;border:1px solid #c1cdc1;border-radius:7px;font:600 13px var(--mono)}
+.info{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.badge{display:inline-flex;align-items:center;gap:6px;color:#13543e;font-size:12px;font-weight:600}
+.badge+.badge:before{content:"·";color:#80928a}
+.badge.warn{color:#864400}
+.note{margin-top:auto;font-size:14px;line-height:1.5;color:var(--sub)}
+.note code{font-size:12px}
+.toggle{display:flex;gap:4px;border:1px solid var(--line);padding:4px;border-radius:12px;background:#f3f5ee;margin:11px 0 15px}
+.toggle button{flex:1;padding:9px 6px;min-height:40px;font-size:14px;font-weight:650;border-radius:8px;line-height:1.2}
+.toggle button[aria-pressed=true]{background:var(--ink);color:white}
+.decision{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;padding:9px 0;min-height:46px;font-size:15px}
+.decision+.decision{border-top:1px solid #e0e6dc}
+.result{font:600 14px var(--mono);white-space:nowrap;padding:6px 10px;border-radius:6px;background:#f0f2ee;color:#46594f}
+.result[data-value=HOLD]{color:#874000;background:#ffe8be}
+.result[data-value=REVIEW]{color:#005440;background:#dcf2e6}
+.reason{padding:11px 14px;background:#eff5e9;border-left:3px solid #7baf74;margin-top:9px;border-radius:2px 9px 9px 2px;font-size:14px;line-height:1.48}
+.reason[data-value=HOLD]{background:#fff4dc;border-color:#cf812b}
+.state{font:12px var(--mono);color:var(--sub);margin-top:14px}
+details{margin:15px 0 0;background:var(--white);border-radius:13px;border:1px solid var(--line);font-size:14px}
+summary{padding:15px 22px;cursor:pointer;font-weight:650;color:var(--ink)}
+details[open] summary{border-bottom:1px solid var(--line)}
+.inspect{padding:16px 22px;display:grid;gap:14px}
+dt{margin-bottom:4px;font-weight:650}
+dd{font:13px/1.5 var(--mono);overflow-wrap:anywhere;color:var(--green)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 var(--mono);margin:0}
+.foot{margin:18px 0 32px;font-size:13px}
+.foot p+p{margin-top:6px}
+[hidden]{display:none!important}
+@media(max-width:850px){
+.wrap{width:calc(100% - 38px)}.hero p{font-size:15px}.step{gap:5px;font-size:13px}
+.grid{grid-template-columns:1fr 1.15fr;gap:10px}.card{padding:17px}.decision{font-size:14px}
+.step{flex-direction:column;padding:12px 2px 10px}.art{height:135px}
+}
+@media(max-width:705px){
+.wrap{width:calc(100% - 30px)}.top{height:51px}.brand{font-size:14px}.lang{padding:7px 8px;min-width:65px}
+.hero{padding:17px 0 19px;min-height:0}.art{display:none}h1{font-size:clamp(32px,8.8vw,46px);margin:5px 0 7px}
+.hero p{font-size:14px}.steps{width:100%}.step{font-size:12px;gap:6px;line-height:1.13;justify-content:flex-start}
+.step b{height:25px;width:25px;font-size:12px}.controls{margin:16px 0 12px;align-items:flex-start;gap:6px}
+h2{font-size:19px}.arrows button{width:35px;height:36px;border-radius:9px}.arrows{gap:5px}
+.controls p{font-size:13px}.grid{grid-template-columns:minmax(0,1fr);gap:12px}
+.card{padding:16px;border-radius:14px}.paper{grid-row:2}.toggle{margin:9px 0 7px}
+.toggle button{font-size:13px}.decision{font-size:14px;min-height:39px;padding:6px 0}
+.result{font-size:13px;padding:6px 7px}.state{font-size:12px}.kicker{font-size:10px}
+.reason{font-size:14px;padding:10px 12px;margin-top:6px}.papertitle{font-size:23px}
+.inspect,summary{padding:14px}.step span{max-width:100%;overflow-wrap:anywhere}
+}
+@media(max-width:360px){.step{font-size:11px}.brand{font-size:13px}.card{padding:13px}.decision{font-size:13px}.result{font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="row top">
+   <div class="brand"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 8 13 2l11 6-11 6z" fill="currentColor"/><path d="m2 13 11 6 11-6M2 18l11 6 11-6"/></svg>Award Amendments</div>
+   <button class="lang" id="language">УКР</button>
+  </div>
+  <div class="row hero">
+   <div><div class="kicker" data-label="eyebrow"></div><h1 data-label="title"></h1><p data-label="lead"></p></div>
+   <svg class="art" aria-hidden="true" viewBox="0 0 258 160" fill="none">
+    <g stroke="#648b79" stroke-width="1.2" stroke-dasharray="3 5"><path d="M22 11v134M240 11v134M5 37h249M5 129h249"/></g>
+    <g transform="rotate(-13 110 73)"><rect x="32" y="16" width="156" height="99" rx="8" fill="#286555" stroke="#75a996" stroke-width="1.5"/><path d="M48 38h65m-65 9h30m-30 12h52" stroke="#8dbca6" stroke-width="3"/></g>
+    <g transform="rotate(8 143 84)">
+     <rect x="60" y="34" width="165" height="103" rx="9" fill="#d1f1a5"/>
+     <g stroke="#1b5246"><path d="M76 57h48m-48 8h24m-24 36h52m-52 8h44" stroke-width="3"/><path d="M60 83h165" stroke-dasharray="5 4"/><path d="M76 122h29" stroke-width="1.5"/></g>
+     <g fill="#103c35"><circle cx="60" cy="83" r="6"/><circle cx="225" cy="83" r="6"/><path d="M166 47h4v24h-4zm7 0h2v24h-2zm6 0h6v24h-6zm9 0h2v24h-2zm5 0h4v24h-4zm8 0h1v24h-1zm5 0h3v24h-3z"/></g>
+     <text x="153" y="121" font-family="Georgia,serif" font-size="26" font-style="italic" fill="#174538">v1</text>
+    </g>
+    <g transform="translate(57 106)"><circle r="35" fill="#ffce85" stroke="#103c35" stroke-width="3"/><path d="M-17 0a17 17 0 1 1 6 13M-17-14V0h14M0-10V0l9 6" stroke="#163e37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+   </svg>
+  </div>
+ </div>
+</header>
+<noscript>Enable JavaScript for the offline tour. The repository README also contains the five observations.</noscript>
+<nav class="tour"><div class="wrap steps" id="steps"></div></nav>
+<main class="wrap">
+ <div class="row controls">
+   <div><h2 id="event"></h2><p id="context"></p></div>
+   <div class="arrows">
+    <button id="prev"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+    <button id="next"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+   </div>
+ </div>
+ <div class="grid">
+  <article class="card paper">
+   <div class="row hdr"><div class="kicker" data-label="image"></div><span class="tag" id="version"></span></div>
+   <div class="papertitle" data-label="schedule"></div>
+   <div class="slots" id="slots"></div>
+   <div class="info"><span class="badge" id="valid"></span><span class="badge" id="stale"></span></div>
+   <div class="note" id="source"></div>
+  </article>
+  <article class="card">
+   <div class="kicker" id="history" data-label="history"></div>
+   <div class="toggle" role="group" aria-labelledby="history">
+    <button id="seen" data-label="seen"></button><button id="missed" data-label="missed"></button>
+   </div>
+   <div aria-live="polite" aria-atomic="true">
+    <div class="decision"><span data-label="single"></span><strong id="single" class="result"></strong></div>
+    <div class="decision"><span data-label="kept"></span><strong id="kept" class="result"></strong></div>
+    <div class="reason" id="why"></div>
+    <div class="state" id="checkpoint"></div>
+   </div>
+  </article>
+ </div>
+ <details>
+  <summary data-label="details"></summary>
+  <div class="inspect">
+   <p id="explain"></p>
+   <dl><dt data-label="root"></dt><dd id="root"></dd></dl>
+   <dl><dt data-label="prior"></dt><dd id="prior"></dd></dl>
+   <dl><dt data-label="after"></dt><dd id="after"></dd></dl>
+   <p data-label="rerun"></p>
+   <pre>npm ci --ignore-scripts --no-audit --no-fund
+python3 check_replay.py</pre>
+  </div>
+ </details>
+ <footer class="foot"><p data-label="glossary"></p><p data-label="limitation"></p></footer>
+</main>
+<script id="reader">
+// Projection of the four distinct observations in replay.py.
+const inputs = {
+  v1: {"revision":1,"valid":true,"stale":false,"root":"sha256-4c597242110e07bad1c6475c8be4c027eb2039c4040bdb68ca0a3cc24b4d4f80","awards":[{"slot":"A","kind":"cash","usd":600},{"slot":"B","kind":"cash","usd":400}]},
+  pending: {"revision":1,"valid":true,"stale":true,"root":"sha256-4c597242110e07bad1c6475c8be4c027eb2039c4040bdb68ca0a3cc24b4d4f80","awards":[{"slot":"A","kind":"cash","usd":600},{"slot":"B","kind":"cash","usd":400}]},
+  v2: {"revision":2,"valid":true,"stale":false,"root":"sha256-c55bac880b096fd4da7b0784bc442fca68ccf6a15309ec2f6aef72ff427b2026","awards":[{"slot":"A","kind":"credit","usd":600},{"slot":"B","kind":"credit","usd":400}]},
+  v3: {"revision":3,"valid":true,"stale":false,"root":"sha256-faaa28b51c93760be6394c3bb76df32df318522326dcc63fb85892e6a18de24f","awards":[{"slot":"A","kind":"cash","usd":600},{"slot":"B","kind":"cash","usd":400}]},
+};
+const routes = {
+  seen:   ["v1", "pending", "v2", "v1", "v3"],
+  missed: ["v1", null, null, "v1", "v3"]
+};
+
+// This viewer only handles the embedded complete schedules. For new data use rules.py.
+function replay(keys) {
+  let after = {revision: 0, root: null};
+  let before, single, kept;
+  for (const key of keys) {
+    before = after;
+    if (key === null) {
+      single = kept = null;
+      continue;
+    }
+    const {revision, root, awards, valid, stale} = inputs[key];
+    const cash = awards.reduce((total, slot) => total + (slot.kind === "cash" ? slot.usd : 0), 0);
+    const fresh = valid && !stale;
+    single = fresh ? [cash ? "REVIEW" : "SKIP", cash] : ["HOLD", null];
+    const newer = revision > before.revision;
+    const repeat = revision === before.revision && root === before.root;
+    if (fresh && (newer || repeat)) {
+      after = {revision, root};
+      kept = single;
+    } else {
+      kept = ["HOLD", null];
+    }
+  }
+  return {single, kept, before, after};
+}
+</script>
+<script>
+"use strict";
+const copy = {
+ en: {
+  eyebrow:"Knolo  /  Interactive replay  /  Fictional awards",
+  title:"Is the cash back?",
+  lead:"An organiser replaced cash prizes with credits. A backup brings the old figures back. Should an agent recommend the competition?",
+  steps:["Original","Edit","Rebuild","Restore","Reinstate"],
+  events:["The organiser offers two cash prizes","The source changes to credits","The new image contains credits","Someone restores the old file","The organiser reinstates cash"],
+  contexts:[
+   "Revision 1 lists two awards worth a combined $1,000.",
+   "The index still contains the old schedule. The watcher has seen the edit.",
+   "Revision 2 is ready. Both awards now pay in credits.",
+   "The rebuild passes verification. Switch histories to see what the agent can infer.",
+   "Revision 3 explicitly brings both cash prizes back."
+  ],
+  image:"Indexed schedule",schedule:"Oriole Awards",cash:"Cash prize",credit:"Credit value",
+  history:"What did the agent see?",seen:"Saw revision 2",missed:"Missed revision 2",
+  single:"Current image alone",kept:"With checkpoint",offline:"Offline",saved:"Saved revision",empty:"none",
+  why:[
+    "The reader can show the cash schedule for review. It saves revision 1 and its image root.",
+    "Wait for a rebuild. The watcher reports a change, so the reader keeps its last accepted revision.",
+    "Both slots now pay in credits. The reader skips this offer and saves revision 2.",
+    "Hold the recommendation. The agent remembers revision 2, so a fresh copy of revision 1 cannot confirm that cash has returned.",
+    "The new revision is higher than the saved one. The agent can show the cash terms for review again."
+  ],
+  away:"This reader was offline during the amendment. Its checkpoint stays at revision 1. Jump to Restore to see the consequence.",
+  blind:"The agent sees its original revision again. Having missed revision 2, it cannot tell that the organiser withdrew the cash prizes.",
+  source:[
+    "This image establishes the baseline. Its root matches the image at Restore.",
+    "The source already says credits. The last built image still says cash.",
+    "The amended schedule has a different image root. Both archived receipts can be verified separately.",
+    "The image root matches the original. The watcher sees a fresh build because the index agrees with the restored file.",
+    "The amounts match the original offer. The revision and the image root have changed."
+  ],
+  details:"Inspect the evidence and reproduce the replay",
+  root:"Indexed image · stateRoot",prior:"Checkpoint before this step",after:"Checkpoint after this step",
+  explain:"The viewer replays recorded inputs offline. The Python check rebuilds the images, queries Knolo MCP and compares the browser logic with AwardReader.",
+  rerun:"Run these commands in the repository with Node.js 24 and Python 3.11 or later on Linux.",
+  glossary:"REVIEW sends the terms to a human. SKIP means zero cash. HOLD leaves the cash amount unknown.",
+  limitation:"All prizes are fictional. A receipt verifies retrieval from an image. Only the organiser can confirm the current offer.",
+  prev:"Previous step",next:"Next step",restart:"Start again",nav:"Schedule history"
+ },
+ uk: {
+  eyebrow:"Knolo  /  Інтерактивний приклад  /  Вигадані призи",
+  title:"Гроші повернули?",
+  lead:"Організатор замінив гроші на кредити. Після відновлення резервної копії знову видно старі суми. Чи варто агенту радити цей конкурс?",
+  steps:["Старт","Зміна","Збірка","Копія","Гроші"],
+  events:["Організатор пропонує два грошові призи","У файлі гроші замінили на кредити","В оновленому образі вже є кредити","Хтось відновив старий файл","Організатор повернув грошові призи"],
+  contexts:[
+    "У першій версії загальна сума двох призів становить $1 000.",
+    "Індекс ще містить попередні умови. Система вже помітила зміну файлу.",
+    "Друга версія готова. Обидва призи тепер видають кредитами.",
+    "Перевірка пройшла. Перемкни історію агента й порівняй рішення.",
+    "У третій версії організатор прямо вказав, що обидва призи знову грошові."
+  ],
+  image:"Дані в індексі",schedule:"Конкурс Oriole",cash:"Грошовий приз",credit:"Вартість кредитів",
+  history:"Що бачив агент?",seen:"Бачив версію 2",missed:"Пропустив версію 2",
+  single:"Лише поточний образ",kept:"З пам’яттю про зміни",offline:"Поза мережею",saved:"Збережена версія",empty:"немає",
+  why:[
+    "Агент може показати умови людині для перевірки. Він зберігає номер першої версії та її ідентифікатор.",
+    "Слід дочекатися нової збірки. Агент бачить, що файл змінився, і зберігає попередню версію в пам’яті.",
+    "Обидва призи видають кредитами. Агент пропускає конкурс і запам’ятовує другу версію.",
+    "Агент призупиняє рекомендацію. Він уже бачив другу версію. Стара копія після повторної збірки все ще містить скасовані умови.",
+    "Нова версія має вищий номер за збережену. Агент знову може показати грошові умови для перевірки."
+  ],
+  away:"Агент був поза мережею під час зміни. У пам’яті лишилась перша версія. Натисни «Копія», щоб побачити наслідок.",
+  blind:"Агент знову бачить знайому першу версію. Він пропустив другу, тому не може помітити, що організатор скасовував грошові призи.",
+  source:[
+    "Це початковий образ. Його ідентифікатор збігається з тим, що побачимо після відновлення.",
+    "У файлі вже вказані кредити. Індекс досі показує гроші.",
+    "Після зміни умов образ отримав інший ідентифікатор. Обидві архівні квитанції можна перевірити окремо.",
+    "Ідентифікатор образу збігається з початковим. Система звіряє збірку з локальним файлом, який відновили зі старої копії.",
+    "Суми такі самі, як на старті. Змінилися номер версії та ідентифікатор образу."
+  ],
+  details:"Переглянути дані та відтворити перевірку",
+  root:"Поточний образ · stateRoot",prior:"Пам’ять агента до цього кроку",after:"Пам’ять агента після кроку",
+  explain:"Демо відтворює записані дані без інтернету. Python-скрипт заново збирає образи, опитує Knolo MCP і звіряє логіку демо з AwardReader.",
+  rerun:"Ці команди запускають у папці проєкту на Linux з Node.js 24 і Python 3.11 або новішою версією.",
+  glossary:"REVIEW — показати умови людині. SKIP — грошових призів немає. HOLD — сума поки невідома.",
+  limitation:"Усі призи вигадані. Квитанція підтверджує отримання даних із конкретного образу. Чинні умови підтверджує організатор.",
+  prev:"Попередній крок",next:"Наступний крок",restart:"Спочатку",nav:"Історія змін"
+ }
+};
+const el = id => document.getElementById(id);
+const put = (id, value) => { el(id).textContent = value; };
+let lang = navigator.language.toLowerCase().startsWith("uk") ? "uk" : "en";
+let step = 3, mode = "seen";
+const buttons = routes.seen.map((key,i) => {
+  const b = document.createElement("button");
+  b.className = "step";
+  const n = document.createElement("b");
+  n.textContent = i+1;
+  b.append(n, document.createElement("span"));
+  b.onclick = () => { step = i; render(); };
+  el("steps").append(b);
+  return b;
+});
+function render() {
+  const c = copy[lang];
+  document.documentElement.lang = lang;
+  document.title = c.title + " · Award Amendments";
+  put("language", lang === "en" ? "УКР" : "EN");
+  el("language").setAttribute("aria-label", lang === "en" ? "Українською" : "English");
+  document.querySelectorAll("[data-label]").forEach(node => {node.textContent = c[node.dataset.label];});
+  document.querySelector("nav").setAttribute("aria-label", c.nav);
+  buttons.forEach((b,i) => {
+    b.lastChild.textContent = c.steps[i];
+    if (i === step) b.setAttribute("aria-current","step");
+    else b.removeAttribute("aria-current");
+  });
+  const end = step === buttons.length-1;
+  el("prev").disabled = step === 0;
+  el("prev").setAttribute("aria-label",c.prev);
+  el("next").setAttribute("aria-label",end ? c.restart : c.next);
+  el("next").querySelector("path").setAttribute("d",end ? "M4 4v6h6M4 10a8 8 0 1 1 1 7" : "M4 12h16m-7-7 7 7-7 7");
+  put("event",c.events[step]);
+  put("context",c.contexts[step]);
+  for (const key of Object.keys(routes)) el(key).setAttribute("aria-pressed",String(mode === key));
+  const input = inputs[routes.seen[step]];
+  const data = replay(routes[mode].slice(0,step+1));
+  put("version","v" + input.revision);
+  put("source",c.source[step]);
+  el("slots").replaceChildren();
+  for (const prize of input.awards) {
+    const row = document.createElement("div"), letter = document.createElement("span"), amount = document.createElement("b");
+    row.className = "slot";
+    letter.textContent = prize.slot;
+    letter.className = "token";
+    amount.textContent = "$" + prize.usd;
+    row.append(letter,c[prize.kind],amount);
+    el("slots").append(row);
+  }
+  put("valid","valid=" + input.valid);
+  put("stale","stale=" + input.stale);
+  el("stale").classList.toggle("warn",input.stale);
+  for (const id of ["single","kept"]) {
+    const answer = data[id];
+    el(id).dataset.value = answer ? answer[0] : "";
+    const sum = answer && answer[1] !== null ? " $" + answer[1].toLocaleString(lang === "en" ? "en-US" : "uk-UA") : "";
+    put(id,answer ? answer[0] + sum : c.offline);
+  }
+  put("why",!data.kept ? c.away : (step === 3 && mode === "missed") ? c.blind : c.why[step]);
+  el("why").dataset.value = el("kept").dataset.value;
+  const label = state => state.root ? "v" + state.revision : c.empty;
+  put("checkpoint", c.saved + "   " + label(data.before) + " → " + label(data.after));
+  put("root", input.root);
+  for (const [id, state] of [["prior",data.before],["after",data.after]]) {
+    put(id, state.root ? label(state) + " · " + state.root : c.empty);
+  }
+}
+el("prev").onclick = () => {step = Math.max(0,step-1);render();};
+el("next").onclick = () => {step = (step+1)%buttons.length;render();};
+for (const key of Object.keys(routes)) el(key).onclick = () => { mode = key; render(); };
+el("language").onclick = () => { lang = lang === "en" ? "uk" : "en"; render(); };
+render();
+</script>
+</body>
+</html>

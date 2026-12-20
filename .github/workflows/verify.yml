@@ -1,0 +1,30 @@
+name: Verify Award Amendments
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install locked packages
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Consumer rules and archived receipts
+        run: |
+          python3 -m unittest -v test_policy
+          PATH="$PWD/node_modules/.bin:$PATH" python3 verify_saved.py
+      - name: Live MCP replay and offline viewer parity
+        run: python3 check_replay.py

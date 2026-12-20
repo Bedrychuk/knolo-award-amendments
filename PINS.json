@@ -1,0 +1,10 @@
+{
+  "v1": {
+    "byteSha256": "d4259bf804240169142fba1f180ca046b66716a1a1860d9f0aecbc90e55250d9",
+    "stateRoot": "sha256-4c597242110e07bad1c6475c8be4c027eb2039c4040bdb68ca0a3cc24b4d4f80"
+  },
+  "v2": {
+    "byteSha256": "89678fb17b3a51718213361be37b482dedfc2838b9710c56fe7c69999c8567b5",
+    "stateRoot": "sha256-c55bac880b096fd4da7b0784bc442fca68ccf6a15309ec2f6aef72ff427b2026"
+  }
+}
